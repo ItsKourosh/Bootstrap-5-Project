@@ -1,0 +1,57 @@
+i {
+  margin-left: 1px;
+  vertical-align: middle;
+  font-size: larger !important
+}
+.fa-instagram, #insta {
+  background: linear-gradient( 90deg, rgba(131,58,180,1) 0%, rgba(253,29,29,1) 50%, rgba(252,176,69,1) 100% )
+}
+.fa-instagram:hover, #insta:hover {
+  background: linear-gradient( 90deg, rgba(93,0,156,1) 0%, rgba(181,0,0,1) 50%, rgba(191,113,4,1) 100% )
+}
+.fa-twitter, #twit {
+  background: linear-gradient( 210deg, rgba(255,255,255,1) 0%, rgba(105,212,255,1) 35%, rgba(0,149,255,1) 100% )
+}
+.fa-twitter:hover, #twit:hover {
+  background: linear-gradient( 210deg, rgb(150,222,255) 0%, rgb(13,140,190) 35%, rgb(0,94,161) 100% )
+}
+.fa-telegram, #telg {
+  background: linear-gradient( 90deg, rgba(0,195,255,1) 62%, rgba(54,117,255,1) 100% )
+}
+.fa-telegram:hover, #telg:hover {
+  background: linear-gradient( 90deg, rgb(0,143,187) 62%, rgb(15,52,131) 100% )
+}
+.fa-whatsapp, #whtsp {
+  background: linear-gradient( 90deg, green 20%, rgb(73,233,73) 50%, lightgreen 100% )
+}
+.fa-whatsapp:hover, #whtsp:hover {
+  background: linear-gradient( 90deg, rgb(0,75,0) 20%, rgb(28,155,28) 50%, rgb(36,109,36) 100% )
+}
+.fa-snapchat-square, #snp {
+  background: linear-gradient( 90deg, rgba(255,187,0,1) 19%, rgba(255,247,0,1) 50%, rgba(255,187,0,1) 100% )
+}
+.fa-snapchat-square:hover, #snp:hover {
+  background: linear-gradient( 90deg, rgb(255,187,0) 19%, rgb(255,174,0) 50%, rgb(228,138,22) 100% )
+}
+.fa-instagram, #insta, .fa-twitter, #twit, .fa-telegram, #telg, .fa-whatsapp, #whtsp, .fa-snapchat-square, #snp, .fa-instagram:hover, #insta:hover, .fa-twitter:hover, #twit:hover, .fa-telegram:hover, #telg:hover, .fa-whatsapp:hover, #whtsp:hover, .fa-snapchat-square:hover, #snp:hover {
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text
+}
+footer i {
+  color: bisque
+}
+.nav-pills a:hover {
+  color: white;
+  background: cornflowerblue
+}
+select:hover {
+  cursor: pointer
+}
+#lastBtn:hover, #lastBtn:focus {
+  border-color: rgb(255,182,46);
+  background: orange;
+  color: bisque
+}
+img {
+  border-radius: 4px
+}
